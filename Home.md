@@ -10,4 +10,4 @@ cat /etc/pacman.d/mirrorlist \
 | sed '/\[WARN\]/d; s/core/\$repo/g; s/x86_64.*$/\$arch/g' \
 | cut -d ' ' -f 5
 ```
-If you know better solution or improve above one, please share.
+If you know better solution or can improve above one, please share.
